@@ -614,9 +614,6 @@ fit_em_yang_once <- function(dat_short, lambda = 1000, alpha = 0.05,
 }
 
 
-
-
-
 # 4B) Kendra EM-MLM — EM with optional Hessian-based SE
 # =========================================================
 #  EM.estim_cluster_cp()  (Balanced Nested Exchangeable)
