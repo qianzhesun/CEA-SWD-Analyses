@@ -3,10 +3,10 @@
 # =========================================================
 #  Stepped-Wedge CEA Nested Exchangeable— Model Simulation (Chunk Runner)
 #  Per replicate (same dataset):
-#    1) MLM_EM_Kendra            -> model-based SE (Hessian)
-#    2) MLM_EM_Yang              -> model-based SE (Hessian; Yang-style EM generalized)
-#    3) GEE_ind_CR2              -> CR2 robust SE
-#    4) GEE_exch_CR2             -> CR2 robust SE
+#    1) LMM-NE            -> model-based SE (Hessian)
+#    2) LMM-EXCH              -> model-based SE (Hessian; EM generalized)
+#    3) GEE_ind              -> robust SE
+#    4) GEE_exch             -> robust SE
 #    5) TSB_noshrink_BCa
 #    6) TSB_noshrink_BCa_period-preserving
 #  Output: one RDS per SLURM array task into OUT_DIR
