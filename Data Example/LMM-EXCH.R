@@ -1,12 +1,12 @@
 #!/usr/bin/env Rscript
 
 # =========================================================
-#  REAL DATA — Stepped-Wedge CEA (Bivariate) : EM-Yang ONLY
+#  REAL DATA — Stepped-Wedge CEA (Bivariate)
 #
 #  What this script does:
 #    1) Read real SW-CRT data (effect=out_cont_2, cost=out_cont_3)
 #    2) Drop incomplete outcome pairs (if either out1/out2 missing)
-#    3) Fit Yang-style EM bivariate mixed model:
+#    3) Fit LMM-EXCH bivariate mixed model:
 #         - random intercept at CLUSTER level only: (1 | cluster)
 #         - fixed effects (same RHS for both outcomes): arm + time + site
 #    4) Report:
