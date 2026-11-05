@@ -1,12 +1,12 @@
 #!/usr/bin/env Rscript
 
 # =========================================================
-#  REAL DATA — Stepped-Wedge CEA (Bivariate) : EM-Kendra ONLY
+#  REAL DATA — Stepped-Wedge CEA (Bivariate)
 #
 #  What this script does:
 #    1) Read real SW-CRT data (effect=out_cont_1, cost=out_cont_3)
 #    2) Drop incomplete outcome pairs (if either out1/out2 missing)
-#    3) Fit Kendra-style EM bivariate mixed model:
+#    3) Fit LMM-NE bivariate mixed model:
 #         - random intercept at CLUSTER level:        (1 | cluster)
 #         - random intercept at CLUSTER-PERIOD level: (1 | cluster.period)
 #         - fixed effects (same RHS for both outcomes): arm + time + site
