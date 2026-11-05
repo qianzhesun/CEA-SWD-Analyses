@@ -2,7 +2,7 @@
 
 # =========================================================
 #  Incomplete Stepped-Wedge CEA Simulation
-#  Kendra incomplete EM only
+#  LMM-NE incomplete version only
 #
 #  Incomplete design matches the figure exactly:
 #    clusters  1-10 : 0 1 1 NA
@@ -11,7 +11,7 @@
 #    clusters 21-30 : NA 0 0 1
 #
 #  Per replicate:
-#    1) MLM_EM_Kendra_incomplete  -> model-based SE (Hessian)
+#    1) LMM-NE_incomplete  -> model-based SE (Hessian)
 #    2) also returns fitted ICC / rho parameters
 #
 #  Output: one RDS per SLURM array task into OUT_DIR
