@@ -1,0 +1,331 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) StdEnv
+[INFO] Reading: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/data_example/Haines_29088237/Standardized_data/trial_data.csv 
+
+=== UNIQUES BEFORE COMPLETE-PAIR FILTER ===
+rows:      14834 
+clusters:  12 
+sites:     2 
+times:    9 range: 1..9
+arm lvls: 0, 1
+
+=== CHECK: site vs cluster mapping ===
+Sites per cluster (should be 1 always):
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+      1       1       1       1       1       1 
+Clusters per site:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+      6       6       6       6       6       6 
+
+=== MISSINGNESS (pair-level) ===
+Total rows: 14834 
+Rows with missing effect/cost: 134 
+[INFO] Common analysis sample after dropping incomplete pairs: 14700 rows.
+
+=== DESIGN MATRIX RANK CHECK: UNSCALED GEE/TSB ===
+Rank: 22 / 22 
+
+=== SCALE ESTIMATES FOR SCALED GEE ===
+sigma_E_hat = 8.187108
+sigma_C_hat = 12076.994068
+
+=== DESIGN MATRIX RANK CHECK: SCALED GEE ===
+Rank: 22 / 22 
+
+=========================================================
+1) GEE-IND
+=========================================================
+
+--- geepack::summary() (NOTE: SE here is NOT CR3) ---
+
+Call:
+geeglm(formula = form_fe, family = gaussian(), data = df_long, 
+    id = cluster, corstr = "independence")
+
+ Coefficients:
+                            Estimate    Std.err    Wald Pr(>|W|)    
+(Intercept)                   5.9917     0.5474 119.827  < 2e-16 ***
+labelcost                  9004.8869   357.2460 635.363  < 2e-16 ***
+time_f2                      -0.5207     0.3231   2.598 0.107023    
+time_f3                       0.3884     0.4714   0.679 0.409921    
+time_f4                      -0.8966     0.4984   3.236 0.072024 .  
+time_f5                      -0.6550     0.4061   2.602 0.106716    
+time_f6                      -1.0441     0.6491   2.588 0.107698    
+time_f7                      -1.5112     0.8940   2.858 0.090932 .  
+time_f8                      -1.4148     1.1664   1.471 0.225122    
+time_f9                      -1.7701     1.0994   2.592 0.107401    
+arm                           1.7994     0.7570   5.650 0.017454 *  
+labelcost:time_f2          -400.6553   406.5875   0.971 0.324423    
+labelcost:time_f3            75.8467   568.2253   0.018 0.893814    
+labelcost:time_f4         -2046.1017   619.4399  10.911 0.000956 ***
+labelcost:time_f5         -2901.6384   616.0903  22.182 2.48e-06 ***
+labelcost:time_f6         -1453.3837   645.5749   5.068 0.024366 *  
+labelcost:time_f7         -1501.2634   824.3390   3.317 0.068581 .  
+labelcost:time_f8         -1936.0133  1076.5898   3.234 0.072132 .  
+labelcost:time_f9         -2267.3189  1238.8127   3.350 0.067215 .  
+labelcost:arm              1911.5706   655.0703   8.515 0.003522 ** 
+labeleffect:factor(site)2    -0.6303     0.6427   0.962 0.326798    
+labelcost:factor(site)2     823.6161   709.5949   1.347 0.245770    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation structure = independence 
+Estimated Scale Parameters:
+
+            Estimate Std.err
+(Intercept) 72303307 9405449
+Number of clusters:   12  Maximum cluster size: 4438 
+
+--- CR3 SE (used for inference): key coefficients ---
+          arm labelcost:arm 
+        1.094       857.792 
+dLOS = 1.799417
+dE   = -1.799417
+dC   = 1913.370033
+    inb      se    ci_l    ci_u 
+-2302.0   992.8 -4247.9  -356.2 
+
+=========================================================
+2) GEE-EXCH
+=========================================================
+
+--- geepack::summary() (NOTE: SE here is NOT CR3) ---
+
+Call:
+geeglm(formula = form_fe, family = gaussian(), data = df_long, 
+    id = cluster, corstr = "exchangeable")
+
+ Coefficients:
+                           Estimate   Std.err   Wald Pr(>|W|)    
+(Intercept)                  -5.278    25.142   0.04  0.83373    
+labelcost                  9004.887   357.246 635.36  < 2e-16 ***
+time_f2                     -17.939    36.231   0.25  0.62050    
+time_f3                     -23.196    34.436   0.45  0.50057    
+time_f4                      27.196    77.759   0.12  0.72653    
+time_f5                      -0.616   101.435   0.00  0.99515    
+time_f6                      33.723   122.639   0.08  0.78333    
+time_f7                      -0.613   155.051   0.00  0.99685    
+time_f8                      74.853   208.466   0.13  0.71955    
+time_f9                      83.773   204.122   0.17  0.68151    
+arm                         -28.603   155.212   0.03  0.85379    
+labelcost:time_f2          -400.655   406.587   0.97  0.32442    
+labelcost:time_f3            75.847   568.225   0.02  0.89381    
+labelcost:time_f4         -2046.102   619.440  10.91  0.00096 ***
+labelcost:time_f5         -2901.638   616.090  22.18  2.5e-06 ***
+labelcost:time_f6         -1453.384   645.575   5.07  0.02437 *  
+labelcost:time_f7         -1501.263   824.339   3.32  0.06858 .  
+labelcost:time_f8         -1936.013  1076.590   3.23  0.07213 .  
+labelcost:time_f9         -2267.319  1238.813   3.35  0.06721 .  
+labelcost:arm              1911.571   655.070   8.52  0.00352 ** 
+labeleffect:factor(site)2    70.435    66.098   1.14  0.28660    
+labelcost:factor(site)2     894.681   759.929   1.39  0.23907    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation structure = exchangeable 
+Estimated Scale Parameters:
+
+            Estimate Std.err
+(Intercept) 72306523 9409570
+  Link = identity 
+
+Estimated Correlation Parameters:
+      Estimate Std.err
+alpha  0.00369 0.00283
+Number of clusters:   12  Maximum cluster size: 4438 
+
+--- CR3 SE (used for inference): key coefficients ---
+          arm labelcost:arm 
+          205           858 
+dLOS = -28.602573
+dE   = 28.602573
+dC   = 1882.968042
+   inb     se   ci_l   ci_u 
+  4295  43918 -81782  90372 
+
+=========================================================
+3) GEE-IND-scaled
+=========================================================
+
+--- geepack::summary() [SCALED] (NOTE: SE here is NOT CR3) ---
+
+Call:
+geeglm(formula = form_fe_std, family = gaussian(), data = df_long_scaled, 
+    id = cluster, corstr = corstr)
+
+ Coefficients:
+                          Estimate Std.err   Wald Pr(>|W|)    
+(Intercept)                 0.7319  0.0669 119.83  < 2e-16 ***
+labelcost                   0.0143  0.0395   0.13  0.71771    
+time_f2                    -0.0636  0.0395   2.60  0.10702    
+time_f3                     0.0474  0.0576   0.68  0.40992    
+time_f4                    -0.1095  0.0609   3.24  0.07202 .  
+time_f5                    -0.0800  0.0496   2.60  0.10672    
+time_f6                    -0.1275  0.0793   2.59  0.10770    
+time_f7                    -0.1846  0.1092   2.86  0.09093 .  
+time_f8                    -0.1728  0.1425   1.47  0.22512    
+time_f9                    -0.2162  0.1343   2.59  0.10740    
+arm                         0.2198  0.0925   5.65  0.01745 *  
+labelcost:time_f2           0.0304  0.0242   1.57  0.21005    
+labelcost:time_f3          -0.0411  0.0416   0.98  0.32225    
+labelcost:time_f4          -0.0600  0.0502   1.43  0.23213    
+labelcost:time_f5          -0.1603  0.0423  14.38  0.00015 ***
+labelcost:time_f6           0.0071  0.0732   0.01  0.92270    
+labelcost:time_f7           0.0602  0.0856   0.49  0.48198    
+labelcost:time_f8           0.0124  0.0964   0.02  0.89780    
+labelcost:time_f9           0.0283  0.1057   0.07  0.78872    
+labelcost:arm              -0.0614  0.0799   0.59  0.44284    
+labeleffect:factor(site)2  -0.0770  0.0785   0.96  0.32680    
+labelcost:factor(site)2     0.0682  0.0588   1.35  0.24577    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation structure = independence 
+Estimated Scale Parameters:
+
+            Estimate Std.err
+(Intercept)     0.99   0.105
+Number of clusters:   12  Maximum cluster size: 4438 
+
+--- CR3 SE on standardized scale: key coefficients ---
+          arm labelcost:arm 
+        0.134         0.118 
+dLOS = 1.799417
+dE   = -1.799417
+dC   = 1913.370033
+  inb    se  ci_l  ci_u 
+-2302   993 -4248  -356 
+
+=========================================================
+4) GEE-EXCH-scaled
+=========================================================
+
+--- geepack::summary() [SCALED] (NOTE: SE here is NOT CR3) ---
+
+Call:
+geeglm(formula = form_fe_std, family = gaussian(), data = df_long_scaled, 
+    id = cluster, corstr = corstr)
+
+ Coefficients:
+                          Estimate Std.err   Wald Pr(>|W|)    
+(Intercept)                 0.7497  0.0691 117.77  < 2e-16 ***
+labelcost                   0.0143  0.0395   0.13  0.71771    
+time_f2                    -0.0705  0.0444   2.52  0.11256    
+time_f3                     0.0441  0.0557   0.63  0.42845    
+time_f4                    -0.1054  0.0607   3.02  0.08221 .  
+time_f5                    -0.0771  0.0523   2.17  0.14030    
+time_f6                    -0.1186  0.0690   2.95  0.08583 .  
+time_f7                    -0.1806  0.0906   3.98  0.04617 *  
+time_f8                    -0.1512  0.1311   1.33  0.24883    
+time_f9                    -0.1969  0.1093   3.25  0.07152 .  
+arm                         0.2017  0.0691   8.53  0.00350 ** 
+labelcost:time_f2           0.0304  0.0242   1.57  0.21005    
+labelcost:time_f3          -0.0411  0.0416   0.98  0.32225    
+labelcost:time_f4          -0.0600  0.0502   1.43  0.23213    
+labelcost:time_f5          -0.1603  0.0423  14.38  0.00015 ***
+labelcost:time_f6           0.0071  0.0732   0.01  0.92270    
+labelcost:time_f7           0.0602  0.0856   0.49  0.48198    
+labelcost:time_f8           0.0124  0.0964   0.02  0.89780    
+labelcost:time_f9           0.0283  0.1057   0.07  0.78872    
+labelcost:arm              -0.0614  0.0799   0.59  0.44284    
+labeleffect:factor(site)2  -0.0738  0.0807   0.84  0.36024    
+labelcost:factor(site)2     0.0713  0.0669   1.14  0.28627    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation structure = exchangeable 
+Estimated Scale Parameters:
+
+            Estimate Std.err
+(Intercept)    0.991   0.105
+  Link = identity 
+
+Estimated Correlation Parameters:
+      Estimate Std.err
+alpha  0.00834  0.0032
+Number of clusters:   12  Maximum cluster size: 4438 
+
+--- CR3 SE on standardized scale: key coefficients ---
+          arm labelcost:arm 
+       0.0946        0.1177 
+dLOS = 1.651384
+dE   = -1.651384
+dC   = 1695.002307
+  inb    se  ci_l  ci_u 
+-2052   818 -3655  -448 
+
+=========================================================
+5) EM-EXCH
+=========================================================
+status: OK 
+iter:    5 
+loglik:  -76145 
+SEcheck: GOOD 
+dLOS: 1.56 
+dE:   -1.56 
+dC:   1840 
+  inb    se  ci_l  ci_u 
+-2177   389 -2940 -1415 
+
+--- EM-EXCH ICC / rho diagnostics ---
+ rho0_E  rho0_C rho0_EC rho2_EC 
+ 0.0170  0.0127  0.0062  0.7382 
+
+=========================================================
+6) EM-NE
+=========================================================
+status: OK 
+iter:    66 
+loglik:  -76113 
+SEcheck: GOOD 
+n_clusters:         12 
+n_cluster_periods:  84 
+t_max:              7 
+dLOS: 1.68 
+dE:   -1.68 
+dC:   1929 
+  inb    se  ci_l  ci_u 
+-2293   470 -3214 -1371 
+
+--- EM-NE ICC / rho diagnostics ---
+ rho0_E  rho1_E  rho0_C  rho1_C rho0_EC rho1_EC rho2_EC 
+0.02419 0.01536 0.01472 0.01251 0.00910 0.00571 0.73347 
+
+=========================================================
+7) TSB
+=========================================================
+dLOS = 1.799417
+dE   = -1.799417
+dC   = 1913.370033
+  inb    se  ci_l  ci_u 
+-2302   914 -4289  -633 
+There were 50 or more warnings (use warnings() to see the first 50)
+
+=========================================================
+8) TSB-PP
+=========================================================
+dLOS = 1.799417
+dE   = -1.799417
+dC   = 1913.370033
+  inb    se  ci_l  ci_u 
+-2302   902 -3939  -209 
+There were 50 or more warnings (use warnings() to see the first 50)
+
+=========================================================
+FINAL SUMMARY — ALL 8 METHODS
+=========================================================
+           model   dLOS    dE   dC   inb    se   ci_l  ci_u
+         GEE-IND   1.80 -1.80 1913 -2302   993  -4248  -356
+        GEE-EXCH -28.60 28.60 1883  4295 43918 -81782 90372
+  GEE-IND-scaled   1.80 -1.80 1913 -2302   993  -4248  -356
+ GEE-EXCH-scaled   1.65 -1.65 1695 -2052   818  -3655  -448
+         EM-EXCH   1.56 -1.56 1840 -2177   389  -2940 -1415
+           EM-NE   1.68 -1.68 1929 -2293   470  -3214 -1371
+             TSB   1.80 -1.80 1913 -2302   914  -4289  -633
+          TSB-PP   1.80 -1.80 1913 -2302   902  -3939  -209
+
+Common analysis sample size: 14700 individual rows
+All final effects/costs/INBs are on ORIGINAL units.
+DONE.
