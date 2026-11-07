@@ -8,7 +8,7 @@
 # For group j, the size of its posterior covariance matrix Nujj is dynamic and is determined by the actual #periods. It contains 1 b_j module and nperiods[j] s_{jt} modules.
 
 
-#  Kendra-style EM for INCOMPLETE DESIGN
+#  LMM-NE EM for INCOMPLETE DESIGN
 #
 #  Main features:
 #    1) Real-data input with paired outcomes:
@@ -187,11 +187,11 @@ bdiag_dense <- function(lmat) {
 
 
 # =========================================================
-# 5) Incomplete-design Kendra EM
+# 5) Incomplete-design LMM-NE EM
 #    General observed-data EM:
 #      Y_ijt = X_ijt beta + b_j + s_jt + e_ijt
 # =========================================================
-EM.estim_kendra_incomplete <- function(data,
+EM.estim_LMM-NE_incomplete <- function(data,
                                        formula1, formula2,
                                        cluster_var = "cluster",
                                        cluster_period_var = "cluster_period",
@@ -663,9 +663,9 @@ EM.estim_kendra_incomplete <- function(data,
 
 
 # =========================================================
-# 6) Wrapper for real-data Kendra EM
+# 6) Wrapper for real-data LMM-NE EM
 # =========================================================
-fit_em_kendra_real <- function(dat,
+fit_em_LMM-NE_real <- function(dat,
                                lambda = 1000,
                                alpha = 0.05,
                                maxiter = 500,
@@ -688,7 +688,7 @@ fit_em_kendra_real <- function(dat,
   form2 <- out2_scaled ~ arm + time + site
 
   em <- tryCatch(
-    EM.estim_kendra_incomplete(
+    EM.estim_LMM-NE_incomplete(
       data = dat2,
       formula1 = form1,
       formula2 = form2,
@@ -707,7 +707,7 @@ fit_em_kendra_real <- function(dat,
   if (is.null(em) || !isTRUE(em$ok) || is.null(em$theta$zeta) || any(!is.finite(em$theta$zeta))) {
     return(list(
       ok = FALSE,
-      msg = "Kendra EM failed",
+      msg = "LMM-NE EM failed",
       dE = NA_real_,
       dC = NA_real_,
       inb = NA_real_,
@@ -857,8 +857,8 @@ calc_rho_nested_exchangeable <- function(SigmaPhi, SigmaPsi, SigmaE, cost_scale 
 # =========================================================
 set.seed(SEED0)
 
-cat("\n=== FIT: Kendra EM (real data, incomplete design) ===\n")
-res <- fit_em_kendra_real(
+cat("\n=== FIT: LMM-NE EM (real data, incomplete design) ===\n")
+res <- fit_em_LMM-NE_real(
   dt,
   lambda = LAMBDA,
   alpha = ALPHA,
