@@ -1,0 +1,20 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) StdEnv
+========== Simulation Summary (CR3 + NAIVE) ==========
+            model Used  EstMean    EmpSD MeanSE_Model      RelBias     RMSE
+1  GEE-EXCH_naive 2000 479.0335 122.2992     69.73216 -0.002013562 122.2724
+2 GEE-EXCH_scaled 2000 479.0335 122.2992    133.43479 -0.002013562 122.2724
+3   GEE-IND_naive 2000 474.9520 135.2318     62.96226 -0.010516676 135.2922
+4  GEE-IND_scaled 2000 474.9520 135.2318    152.25167 -0.010516676 135.2922
+  Coverage_z CI_Width_z Coverage_t CI_Width_t
+1     0.7190   273.3451     0.8415   341.2569
+2     0.9415   523.0548     0.9750   653.0063
+3     0.6290   246.8075     0.7375   308.1262
+4     0.9385   596.8156     0.9675   745.0928
+
+True INB: 480 
+Total rows: 4000  | Used OK rows: 4000 
+Clusters I: 8  | t df: 6  | alpha: 0.05 
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable/rho0E=0.05_rho0C=0.05_rho2EC=0.5_CAC=0.5_I=8_J=5_r=0.025/GEE_scaled/rds_out/final_summary.csv 

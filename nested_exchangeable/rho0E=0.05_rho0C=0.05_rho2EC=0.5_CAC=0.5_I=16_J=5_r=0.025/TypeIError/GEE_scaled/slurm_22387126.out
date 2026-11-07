@@ -1,0 +1,47 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) StdEnv
+[INFO] Number of chunk files found: 2000 
+[INFO] True INB = 0 
+[INFO] Number of clusters I = 16 
+[INFO] t degrees of freedom = 14 
+[INFO] alpha = 0.05 
+[INFO] t critical value = 2.144787 
+
+=====================================================
+     GEE-SCALED TYPE I ERROR SIMULATION SUMMARY      
+=====================================================
+            model Used   EstMean    EmpSD MeanSE_Model      Bias     RMSE
+1  GEE-EXCH_naive 2000 -1.050160 86.60021     49.57928 -1.050160 86.58492
+2 GEE-EXCH_scaled 2000 -1.050160 86.60021     88.73915 -1.050160 86.58492
+3   GEE-IND_naive 2000 -3.776364 95.23103     44.62233 -3.776364 95.28209
+4  GEE-IND_scaled 2000 -3.776364 95.23103     99.72210 -3.776364 95.28209
+  Coverage_z CI_Width_z TypeI_z Coverage_t CI_Width_t TypeI_t MCSE_TypeI_z
+1     0.7395   194.3472  0.2605     0.7820   212.6740  0.2180  0.009814269
+2     0.9375   347.8511  0.0625     0.9590   380.6531  0.0410  0.005412659
+3     0.6425   174.9163  0.3575     0.6830   191.4108  0.3170  0.010716663
+4     0.9415   390.9034  0.0585     0.9635   427.7653  0.0365  0.005247750
+  MCSE_TypeI_t
+1  0.009232443
+2  0.004433903
+3  0.010404590
+4  0.004193313
+
+True INB: 0 
+Clusters I: 16 
+t df: 14 
+alpha: 0.05 
+Original simulation rows: 4000 
+Used OK rows: 4000 
+
+=====================================================
+       TYPE I ERROR / COVERAGE CHECK                 
+=====================================================
+            model       Check_z       Check_t
+1  GEE-EXCH_naive  5.551115e-17  2.775558e-17
+2 GEE-EXCH_scaled  0.000000e+00 -3.469447e-17
+3   GEE-IND_naive -5.551115e-17  5.551115e-17
+4  GEE-IND_scaled  6.938894e-18  2.081668e-17
+
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable/rho0E=0.05_rho0C=0.05_rho2EC=0.5_CAC=0.5_I=16_J=5_r=0.025/TypeIError/GEE_scaled/rds_out/final_summary_type1.csv 

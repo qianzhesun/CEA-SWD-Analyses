@@ -1,0 +1,47 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) StdEnv
+[INFO] True INB = 0 
+[INFO] Number of clusters I = 16 
+[INFO] t degrees of freedom = 14 
+[INFO] t critical value = 2.144787 
+
+========== Type I Error Simulation Summary ==========
+     model Total Used Convergence_Rate   EstMean      EmpSD MeanSE_Model
+1 GEE-EXCH  2000 2000            1.000 44.093526 1426.36347   1476.16612
+2  GEE-IND  2000 2000            1.000 -3.776364   95.23103     99.72210
+3 LMM-EXCH  2000 1990            0.995 -1.266039   80.83441     53.52527
+4   LMM-NE  2000 2000            1.000 -1.698762   80.10131     74.17291
+5      TSB  2000 2000            1.000 -3.776364   95.23103    101.00570
+6   TSB-PP  2000 2000            1.000 -3.776364   95.23103    100.69021
+       Bias       RMSE Coverage_z CI_Width_z   TypeI_z Coverage_t CI_Width_t
+1 44.093526 1426.68838  0.9430000  5786.4649 0.0570000  0.9640000  6332.1229
+2 -3.776364   95.28209  0.9415000   390.9034 0.0585000  0.9635000   427.7653
+3 -1.266039   80.82402  0.7974874   209.8152 0.2025126  0.8422111   229.6006
+4 -1.698762   80.09930  0.9200000   290.7525 0.0800000  0.9470000   318.1701
+5 -3.776364   95.28209  0.9495000   409.1582 0.0505000  0.9725000   433.2713
+6 -3.776364   95.28209  0.9520000   407.8608 0.0480000  0.9705000   431.9180
+    TypeI_t
+1 0.0360000
+2 0.0365000
+3 0.1577889
+4 0.0530000
+5 0.0275000
+6 0.0295000
+
+True INB: 0 
+Number of clusters: 16 
+t degrees of freedom: 14 
+Total rows: 12000  | Used OK rows: 11990 
+
+========== Type I / Coverage Consistency Check ==========
+     model       Check_z       Check_t
+1 GEE-EXCH -4.857226e-17 -3.469447e-17
+2  GEE-IND  6.938894e-18  2.081668e-17
+3 LMM-EXCH -2.775558e-17  5.551115e-17
+4   LMM-NE  4.163336e-17 -4.857226e-17
+5      TSB  1.387779e-17  3.122502e-17
+6   TSB-PP -4.163336e-17  2.775558e-17
+
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable/rho0E=0.05_rho0C=0.05_rho2EC=0.5_CAC=0.5_I=16_J=5_r=0.025/TypeIError/rds_out/final_summary_type1.csv 
