@@ -1,0 +1,21 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) StdEnv
+========== Simulation Summary ==========
+     model Used  EstMean     EmpSD MeanSE_Model       RelBias       RMSE
+1 GEE-EXCH 1992 552.2305 1822.7074   1910.67872  0.1504802702 1823.68077
+2  GEE-IND 1992 475.5964  103.5823    112.05481 -0.0091742147  103.64984
+3 LMM-EXCH 1988 480.1027   55.4643     53.76435  0.0002138685   55.45044
+4      TSB 1992 475.5964  103.5823    110.42192 -0.0091742147  103.64984
+5   TSB-PP 1992 475.5964  103.5823    110.14841 -0.0091742147  103.64984
+  Coverage_z CI_Width_z Coverage_t CI_Width_t
+1  0.9442771  7489.7229  0.9633534  8195.9966
+2  0.9497992   439.2468  0.9638554   480.6673
+3  0.9381288   210.7524  0.9617706   230.6261
+4  0.9523092   447.9297  0.9693775   473.6629
+5  0.9472892   446.0300  0.9683735   472.4897
+
+True INB: 480 
+Total rows: 9960  | Used OK rows: 9956 
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/simple_exchangeable/rho0E=0.05_rho0C=0.05_rho2EC=0.5_I=16_J=5_r=0.025/rds_out/final_summary.csv 
