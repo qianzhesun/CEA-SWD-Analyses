@@ -1,0 +1,10 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) StdEnv
+boundary (singular) fit: see help('isSingular')
+Warning messages:
+1: In Matrix::nearPD(S, corr = corr, keepDiag = keepDiag, ensureSymmetry = TRUE,  :
+  'nearPD()' did not converge in 100 iterations
+2: In Matrix::nearPD(S, corr = corr, keepDiag = keepDiag, ensureSymmetry = TRUE,  :
+  'nearPD()' did not converge in 100 iterations

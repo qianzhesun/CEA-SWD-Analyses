@@ -1,0 +1,7 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) StdEnv
+Warning message:
+In Matrix::nearPD(S, corr = corr, keepDiag = keepDiag, ensureSymmetry = TRUE,  :
+  'nearPD()' did not converge in 100 iterations

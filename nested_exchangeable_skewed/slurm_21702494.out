@@ -1,0 +1,23 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) StdEnv
+========== Simulation Summary ==========
+     model Used  EstMean      EmpSD MeanSE_Model     RelBias       RMSE
+1 GEE-EXCH 2000 485.3931 1876.33693   1933.34489 0.011235706 1875.87554
+2  GEE-IND 2000 484.9530   94.17515     98.55812 0.010318796   94.28180
+3 LMM-EXCH 1996 482.4157   79.81419     53.19877 0.005032807   79.83075
+4   LMM-NE 2000 483.2126   79.29331     73.81687 0.006692993   79.33856
+5      TSB 2000 484.9530   94.17515     99.96910 0.010318796   94.28180
+6   TSB-PP 2000 484.9530   94.17515     99.41534 0.010318796   94.28180
+  Coverage_z CI_Width_z Coverage_t CI_Width_t
+1  0.9450000  7578.5727  0.9565000  8293.2248
+2  0.9475000   386.3407  0.9605000   422.7723
+3  0.8171343   208.5354  0.8542084   228.2000
+4  0.9335000   289.3568  0.9570000   316.6429
+5  0.9480000   404.3839  0.9710000   428.8248
+6  0.9540000   402.8200  0.9695000   426.4494
+
+True INB: 480 
+Total rows: 12000  | Used OK rows: 11996 
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out/final_summary.csv 

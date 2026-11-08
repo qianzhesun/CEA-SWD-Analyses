@@ -1,0 +1,73 @@
+=========================================================
+[SLURM] Scenario 3: Nested exchangeable skewed costs
+=========================================================
+[SLURM] Job ID              : 21630115
+[SLURM] Array task ID       : 1
+[SLURM] Array task count    : 2000
+[SLURM] CPU threads         : 1
+[SLURM] R executable        : /apps/software/2024a/software/R/4.4.2-gfbf-2024a-bare/bin/Rscript
+[SLURM] R library           : /home/qs78/R/libs
+[SLURM] R script            : /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/skewed_sim_chunk.R
+[SLURM] Main output         : /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting
+[SLURM] RDS output          : /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out
+[SLURM] Validation output   : /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/dgp_validation
+[SLURM] Total simulations   : 2000
+[SLURM] Seed                : 123
+[SLURM] Lambda              : 1000
+[SLURM] Alpha               : 0.05
+[SLURM] TSB bootstrap       : 200
+[SLURM] Validate DGP        : 1
+[SLURM] Validation datasets : 500
+=========================================================
+[INFO] Task 1/2000 | nsim_total=2000 | seed0=123 | lambda=1000.0 | alpha=0.050
+[INFO] Output dir: /nfs/roberts/project/pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out 
+[INFO] Task 1 handles 1 replicates (1..1 subset).
+[INFO] Scenario 3 Cost DGP | logvar=0.500 | CV=0.8054 | baseline mean=49.6628 | baseline SD=40.0 | skewness=2.9388
+
+============================================
+Validating Scenario 3 data generation
+============================================
+Number of validation datasets: 500 
+Validation output directory: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/dgp_validation 
+
+Distribution validation summary:
+
+             outcome theoretical_mean empirical_mean theoretical_sd
+     Centered Effect           0.0000        -0.0029         1.0000
+ Original-scale Cost          49.6628        49.5390        40.0000
+   Centered log-Cost          -0.2500        -0.2521         0.7071
+ empirical_sd theoretical_median empirical_median theoretical_skewness
+       0.9992             0.0000          -0.0027               0.0000
+      39.7513            38.6774          38.6157               2.9388
+       0.7069            -0.2500          -0.2516               0.0000
+ empirical_skewness
+             0.0001
+             2.8743
+            -0.0036
+
+Automatic checks:
+
+                                         check result
+              All generated costs are positive   TRUE
+                     Cost skewness is positive   TRUE
+                 Cost mean exceeds cost median   TRUE
+     Centered Effect skewness is close to zero   TRUE
+   Centered log-Cost skewness is close to zero   TRUE
+  Centered log-Cost mean is close to -logvar/2   TRUE
+ Centered log-Cost SD is close to sqrt(logvar)   TRUE
+
+Validation figure saved to:
+/home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/dgp_validation/scenario3_distribution_validation.png 
+
+Numerical summaries saved to:
+/home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/dgp_validation/scenario3_distribution_summary.csv 
+/home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/dgp_validation/scenario3_distribution_checks.csv 
+
+DGP validation completed. Continuing to the main simulation.
+[INFO] progress: 1/1 (iter=1)
+[1] TRUE
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out/chunk_task001_of2000.rds 
+=========================================================
+[SLURM] Task 1 completed successfully.
+[SLURM] Output directory: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out
+=========================================================

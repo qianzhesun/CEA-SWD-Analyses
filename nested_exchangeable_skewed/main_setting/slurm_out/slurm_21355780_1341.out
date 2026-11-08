@@ -1,0 +1,32 @@
+=========================================================
+[SLURM] Scenario 3: Nested exchangeable skewed costs
+=========================================================
+[SLURM] Job ID              : 21664564
+[SLURM] Array task ID       : 1341
+[SLURM] Array task count    : 2000
+[SLURM] CPU threads         : 1
+[SLURM] R executable        : /apps/software/2024a/software/R/4.4.2-gfbf-2024a-bare/bin/Rscript
+[SLURM] R library           : /home/qs78/R/libs
+[SLURM] R script            : /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/skewed_sim_chunk.R
+[SLURM] Main output         : /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting
+[SLURM] RDS output          : /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out
+[SLURM] Validation output   : /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/dgp_validation
+[SLURM] Total simulations   : 2000
+[SLURM] Seed                : 123
+[SLURM] Lambda              : 1000
+[SLURM] Alpha               : 0.05
+[SLURM] TSB bootstrap       : 200
+[SLURM] Validate DGP        : 0
+[SLURM] Validation datasets : 500
+=========================================================
+[INFO] Task 1341/2000 | nsim_total=2000 | seed0=123 | lambda=1000.0 | alpha=0.050
+[INFO] Output dir: /nfs/roberts/project/pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out 
+[INFO] Task 1341 handles 1 replicates (1341..1341 subset).
+[INFO] Scenario 3 Cost DGP | logvar=0.500 | CV=0.8054 | baseline mean=49.6628 | baseline SD=40.0 | skewness=2.9388
+[INFO] progress: 1/1 (iter=1341)
+[1] TRUE
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out/chunk_task1341_of2000.rds 
+=========================================================
+[SLURM] Task 1341 completed successfully.
+[SLURM] Output directory: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/nested_exchangeable_skewed/main_setting/rds_out
+=========================================================
