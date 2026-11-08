@@ -1,0 +1,10 @@
+[SLURM] JobID=20061739 ArrayTaskID=225 of 2000
+[SLURM] Using R_LIBS_USER=/home/qs78/R/libs/
+[SLURM] Threads=1
+[SLURM] Output dir: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/TSB_resample/R_boot_250/rds_out
+[INFO] Task 225/2000 | nsim_total=2000 | seed0=123 | lambda=1000.0 | alpha=0.050
+[INFO] Output dir: /nfs/roberts/project/pi_fl426/qs78/CEA-SWD-Project/Submission_version/TSB_resample/R_boot_250/rds_out 
+[INFO] Task 225 handles 1 replicates (225..225 subset).
+[INFO] progress: 1/1 (iter=225)
+[1] TRUE
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/TSB_resample/R_boot_250/rds_out/chunk_task225_of2000.rds 

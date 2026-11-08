@@ -1,0 +1,10 @@
+[SLURM] JobID=19425505 ArrayTaskID=974 of 2000
+[SLURM] Using R_LIBS_USER=/home/qs78/R/libs/
+[SLURM] Threads=1
+[SLURM] Output dir: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/TSB_resample/R_boot_150/rds_out
+[INFO] Task 974/2000 | nsim_total=2000 | seed0=123 | lambda=1000.0 | alpha=0.050
+[INFO] Output dir: /nfs/roberts/project/pi_fl426/qs78/CEA-SWD-Project/Submission_version/TSB_resample/R_boot_150/rds_out 
+[INFO] Task 974 handles 1 replicates (974..974 subset).
+[INFO] progress: 1/1 (iter=974)
+[1] TRUE
+[INFO] Saved: /home/qs78/project_pi_fl426/qs78/CEA-SWD-Project/Submission_version/TSB_resample/R_boot_150/rds_out/chunk_task974_of2000.rds 
