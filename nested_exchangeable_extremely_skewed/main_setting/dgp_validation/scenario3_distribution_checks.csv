@@ -1,0 +1,8 @@
+"check","result"
+"All generated costs are positive",TRUE
+"Cost skewness is positive",TRUE
+"Cost mean exceeds cost median",TRUE
+"Centered Effect skewness is close to zero",TRUE
+"Centered log-Cost skewness is close to zero",TRUE
+"Centered log-Cost mean is close to -logvar/2",TRUE
+"Centered log-Cost SD is close to sqrt(logvar)",TRUE
