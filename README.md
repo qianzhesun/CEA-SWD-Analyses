@@ -19,20 +19,6 @@ The methods considered include:
 
 The simulation studies evaluate the impact of correlation structure, outcome scaling, intracluster correlation, trial design, and skewed cost distributions on estimation and statistical inference.
 
-## Repository Structure
-
-- `Simple Exchangeable/`  
-  Simulation code and results under the simple exchangeable correlation structure.
-
-- `Nested Exchangeable/`  
-  Simulation code and results under the nested exchangeable correlation structure.
-
-- `Data Example/`  
-  Code for the illustrative data analysis.
-
-- `utils_SWCRT.R`  
-  Utility functions used across simulation and analysis scripts.
-
 ## Statistical Methods
 
 The analyses compare several approaches for estimating the INMB:
